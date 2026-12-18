@@ -1,4 +1,8 @@
-# Edukacyjne Retro Porty
+<p align="center">
+  <img src="../branding/logo.png" alt="Edukacyjne Porty Retro" width="600">
+</p>
+
+# Edukacyjne Porty Retro
 
 Przywracamy do życia polskie gry i programy edukacyjne z lat 90. i 2000. — z czasów, gdy internet nie był jeszcze powszechnie dostępny. Chcemy, żeby znów można było z nich korzystać na współczesnych komputerach, natywnie i bez konfigurowania emulatorów czy starych systemów.
 
